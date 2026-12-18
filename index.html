@@ -5,89 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DModz | Premium FiveM scripts and custom MLOs</title>
 <meta name="description" content="DModz makes FiveM scripts for Qbox, QBCore and ESX: GlenFuels, MusicPlayer, Vital EMS, Hospitality, EmergencyFX and more. Set up in game, Cfx escrow, free updates.">
-<meta property="og:title" content="DModz | Premium FiveM scripts">
-<meta property="og:description" content="13 FiveM scripts and custom MLOs for Qbox, QBCore and ESX servers.">
+<link rel="canonical" href="https://dalysmodz.github.io/">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="/assets/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DModz">
+<meta property="og:url" content="https://dalysmodz.github.io/">
+<meta property="og:title" content="DModz | Premium FiveM scripts and custom MLOs">
+<meta property="og:description" content="DModz makes FiveM scripts for Qbox, QBCore and ESX: GlenFuels, MusicPlayer, Vital EMS, Hospitality, EmergencyFX and more. Set up in game, Cfx escrow, free updates.">
 <meta property="og:image" content="https://dalysmodz.github.io/assets/banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DModz | Premium FiveM scripts and custom MLOs">
+<meta name="twitter:description" content="DModz makes FiveM scripts for Qbox, QBCore and ESX: GlenFuels, MusicPlayer, Vital EMS, Hospitality, EmergencyFX and more. Set up in game, Cfx escrow, free updates.">
+<meta name="twitter:image" content="https://dalysmodz.github.io/assets/banner.jpg">
 <meta name="theme-color" content="#08080e">
-<style>
-:root{--bg:#08080e;--panel:#12121b;--line:#242433;--text:#f2f2f7;--muted:#a3a3b8;--pink:#ff2a6d;--pink2:#ff5c8f}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
-a{color:var(--pink2)}
-img{max-width:100%;display:block}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-nav{position:sticky;top:0;z-index:5;background:rgba(8,8,14,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
-nav .logo{font-weight:800;font-size:20px;color:var(--text);text-decoration:none;margin-right:auto}
-nav .logo b{color:var(--pink)}
-nav a.l{color:var(--muted);text-decoration:none;font-size:15px}
-nav a.l:hover{color:var(--text)}
-.btn{display:inline-block;background:var(--pink);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:10px}
-.btn:hover{background:var(--pink2)}
-.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
-.hero img{width:100%;border-bottom:1px solid var(--line)}
-.intro{text-align:center;padding:42px 0 10px}
-.intro h1{font-size:clamp(28px,4vw,44px);margin:0 0 10px;line-height:1.15}
-.intro p{color:var(--muted);max-width:720px;margin:0 auto 22px;font-size:18px}
-.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:26px 0 0;padding:0;list-style:none}
-.pills li{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 14px;color:var(--muted);font-size:14px}
-section{padding:56px 0 8px}
-h2{font-size:28px;margin:0 0 6px}
-.sub{color:var(--muted);margin:0 0 24px}
-.feature{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
-.video{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.feature h3{font-size:24px;margin:0 0 8px}
-.feature ul{padding-left:18px;color:var(--muted);margin:0 0 18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
-.card:hover{transform:translateY(-3px);border-color:#3a3a52}
-.card .cover{display:block}
-.card .cover img{width:100%;height:auto;aspect-ratio:480/605;object-fit:cover}
-.card .body{padding:16px;display:flex;flex-direction:column;flex:1}
-.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.card h3{margin:0;font-size:20px}
-.price{font-weight:800;color:var(--pink2)}
-.fw{margin:2px 0 10px;color:var(--muted);font-size:13px}
-.head{margin:0 0 6px;font-weight:600}
-.desc{margin:0 0 16px;color:var(--muted);font-size:14.5px;flex:1}
-.card .btn{text-align:center;padding:9px}
-.bundles{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-.bundle{display:flex;gap:16px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;text-decoration:none;color:var(--text)}
-.bundle img{width:110px;border-radius:10px}
-.bundle h3{margin:0 0 4px;font-size:18px}
-.bundle p{margin:0;color:var(--muted);font-size:14px}
-.bundle .save{margin-top:8px;color:var(--text);font-weight:800;font-size:18px}
-.bundle .save span{font-size:13px;font-weight:700;color:#fff;background:var(--pink);border-radius:6px;padding:2px 7px;margin-left:6px}
-.xmas{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.xmas figure{margin:0}
-.xmas img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
-.xmas figcaption{color:var(--muted);font-size:13px;margin-top:6px}
-.custom{display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:start}
-.short{position:relative;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#000;max-width:320px}
-.short iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.why div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
-.why h3{margin:0 0 6px;font-size:17px}
-.why p{margin:0;color:var(--muted);font-size:14.5px}
-footer{margin-top:64px;border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}
-footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
-footer a{color:var(--muted)}
-@media (max-width:860px){.feature,.custom{grid-template-columns:1fr}.xmas{grid-template-columns:repeat(2,1fr)}nav a.l{display:none}.short{margin:0 auto}}
-</style>
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "DModz", "url": "https://dalysmodz.github.io/", "logo": "https://dalysmodz.github.io/assets/icon-512.png", "sameAs": ["https://dmodz-scripts.tebex.store", "https://www.youtube.com/channel/UCsoENTk0qZGBaIsxh2XhhYA", "https://www.tiktok.com/@dmodz_", "https://github.com/DalysModz"]}</script>
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="logo" href="#"><b>D</b>Modz</a>
-  <a class="l" href="#scripts">Scripts</a>
-  <a class="l" href="#bundles">Bundles</a>
-  <a class="l" href="#custom">Custom work</a>
+  <a class="logo" href="/"><img src="/assets/icon-192.png" alt="" width="30" height="30"><span><b>D</b>Modz</span></a>
+  <a class="l" href="/#scripts">Scripts</a>
+  <a class="l" href="/#bundles">Bundles</a>
+  <a class="l" href="/custom-work/">Custom work</a>
+  <a class="l keep" href="/faq/">FAQ</a>
   <a class="btn" href="https://dmodz-scripts.tebex.store">Store</a>
 </div></nav>
 
-<header class="hero"><img src="assets/banner.jpg" alt="DModz: premium FiveM scripts" width="1600" height="541"></header>
+<header class="hero"><img src="/assets/banner.jpg" alt="DModz: premium FiveM scripts" width="1600" height="541"></header>
 
 <div class="wrap">
   <div class="intro">
@@ -110,7 +56,7 @@ footer a{color:var(--muted)}
           <li>Pour red diesel in for a power boost and a smoke trail</li>
           <li>Staff, upgrades, a fleet, shipping and police raids</li>
         </ul>
-        <a class="btn" href="https://dmodz-scripts.tebex.store/package/7597671">Get GlenFuels · £80</a>
+        <div class="ctas" style="justify-content:flex-start"><a class="btn" href="https://dmodz-scripts.tebex.store/package/7597671">Get GlenFuels · £80</a><a class="btn ghost" href="/glenfuels/">Full details</a></div>
       </div>
     </div>
   </section>
@@ -120,133 +66,133 @@ footer a{color:var(--muted)}
     <p class="sub">Every script is delivered through the Cfx Portal. Prices exclude VAT.</p>
     <div class="grid">
       <article class="card">
-        <a href="https://dmodz-scripts.tebex.store/package/7597671" class="cover"><img src="assets/covers/glenfuels.jpg" alt="DModz GlenFuels cover" loading="lazy" width="480" height="605"></a>
+        <a href="/glenfuels/" class="cover"><img src="/assets/covers/glenfuels.jpg" alt="DModz GlenFuels cover" loading="lazy" width="480" height="605"></a>
         <div class="body">
-          <div class="top"><h3>GlenFuels</h3><span class="price">£80</span></div>
+          <div class="top"><h3><a href="/glenfuels/">GlenFuels</a></h3><span class="price">£80</span></div>
           <p class="fw">Qbox</p>
           <p class="head">A red diesel empire with its own custom depot MLO.</p>
           <p class="desc">A real fuel company with staff, upgrades, a fleet and shipping, plus a red diesel racket under the floor that the police can raid.</p>
-          <a class="btn" href="https://dmodz-scripts.tebex.store/package/7597671">View on Tebex</a>
+          <div class="btns"><a class="btn ghost" href="/glenfuels/">Details</a><a class="btn" href="https://dmodz-scripts.tebex.store/package/7597671">Buy</a></div>
         </div>
       </article>
       <article class="card">
-        <a href="https://dmodz-scripts.tebex.store/package/7563024" class="cover"><img src="assets/covers/musicplayer.jpg" alt="DModz MusicPlayer cover" loading="lazy" width="480" height="605"></a>
+        <a href="/musicplayer/" class="cover"><img src="/assets/covers/musicplayer.jpg" alt="DModz MusicPlayer cover" loading="lazy" width="480" height="605"></a>
         <div class="body">
-          <div class="top"><h3>MusicPlayer</h3><span class="price">£65</span></div>
+          <div class="top"><h3><a href="/musicplayer/">MusicPlayer</a></h3><span class="price">£65</span></div>
           <p class="fw">Qbox · QBCore · ESX</p>
           <p class="head">Car music, speakers, zones and a real DJ station.</p>
           <p class="desc">A CarPlay-style car player, placeable speakers, music zones and 2-deck DJ decks that work with a real DJ controller. Everyone nearby hears the same track.</p>
-          <a class="btn" href="https://dmodz-scripts.tebex.store/package/7563024">View on Tebex</a>
+          <div class="btns"><a class="btn ghost" href="/musicplayer/">Details</a><a class="btn" href="https://dmodz-scripts.tebex.store/package/7563024">Buy</a></div>
         </div>
       </article>
       <article class="card">
-        <a href="https://dmodz-scripts.tebex.store/package/7571458" class="cover"><img src="assets/covers/vital.jpg" alt="DModz Vital cover" loading="lazy" width="480" height="605"></a>
+        <a href="/vital/" class="cover"><img src="/assets/covers/vital.jpg" alt="DModz Vital cover" loading="lazy" width="480" height="605"></a>
         <div class="body">
-          <div class="top"><h3>Vital</h3><span class="price">£50</span></div>
+          <div class="top"><h3><a href="/vital/">Vital</a></h3><span class="price">£50</span></div>
           <p class="fw">Qbox</p>
           <p class="head">A complete EMS and medical system.</p>
           <p class="desc">Real injuries and treatment, AI patients, an NPC ambulance, mass-casualty events, billing and insurance, all set up in game.</p>
-          <a class="btn" href="https://dmodz-scripts.tebex.store/package/7571458">View on Tebex</a>
+          <div class="btns"><a class="btn ghost" href="/vital/">Details</a><a class="btn" href="https://dmodz-scripts.tebex.store/package/7571458">Buy</a></div>
         </div>
       </article>
       <article class="card">
-        <a href="https://dmodz-scripts.tebex.store/package/7644985" class="cover"><img src="assets/covers/hospitality.jpg" alt="DModz Hospitality cover" loading="lazy" width="480" height="605"></a>
+        <a href="/hospitality/" class="cover"><img src="/assets/covers/hospitality.jpg" alt="DModz Hospitality cover" loading="lazy" width="480" height="605"></a>
         <div class="body">
-          <div class="top"><h3>Hospitality</h3><span class="price">£40</span></div>
+          <div class="top"><h3><a href="/hospitality/">Hospitality</a></h3><span class="price">£40</span></div>
           <p class="fw">Qbox · QBCore · ESX</p>
           <p class="head">Run every bar and club in the city.</p>
           <p class="desc">Unlimited sites, each with its own job, staff, stock, menu and till, and drinks made through a real ingredient chain.</p>
-          <a class="btn" href="https://dmodz-scripts.tebex.store/package/7644985">View on Tebex</a>
+          <div class="btns"><a class="btn ghost" href="/hospitality/">Details</a><a class="btn" href="https://dmodz-scripts.tebex.store/package/7644985">Buy</a></div>
         </div>
       </article>
       <article class="card">
-        <a href="https://dmodz-scripts.tebex.store/package/7885391" class="cover"><img src="assets/covers/emergencyfx.jpg" alt="DModz EmergencyFX cover" loading="lazy" width="480" height="605"></a>
+        <a href="/emergencyfx/" class="cover"><img src="/assets/covers/emergencyfx.jpg" alt="DModz EmergencyFX cover" loading="lazy" width="480" height="605"></a>
         <div class="body">
-          <div class="top"><h3>EmergencyFX</h3><span class="price">£20</span></div>
+          <div class="top"><h3><a href="/emergencyfx/">EmergencyFX</a></h3><span class="price">£20</span></div>
           <p class="fw">Standalone · Qbox · QBCore · ESX</p>
           <p class="head">Emergency lighting, set up in game.</p>
           <p class="desc">Proper emergency lighting and sirens configured in game, with your existing ELS configs imported in a click.</p>
-          <a class="btn" href="https://dmodz-scripts.tebex.store/package/7885391">View on Tebex</a>
+          <div class="btns"><a class="btn ghost" href="/emergencyfx/">Details</a><a class="btn" href="https://dmodz-scripts.tebex.store/package/7885391">Buy</a></div>
         </div>
       </article>
       <article class="card">
-        <a href="https://dmodz-scripts.tebex.store/package/7885400" class="cover"><img src="assets/covers/motorcontrol.jpg" alt="DModz MotorControl cover" loading="lazy" width="480" height="605"></a>
+        <a href="/motorcontrol/" class="cover"><img src="/assets/covers/motorcontrol.jpg" alt="DModz MotorControl cover" loading="lazy" width="480" height="605"></a>
         <div class="body">
-          <div class="top"><h3>MotorControl</h3><span class="price">£25</span></div>
+          <div class="top"><h3><a href="/motorcontrol/">MotorControl</a></h3><span class="price">£25</span></div>
           <p class="fw">Qbox · QBCore · ESX</p>
           <p class="head">One staff panel for every player vehicle.</p>
           <p class="desc">Find it, pull it, fix it: every player vehicle on your server in one staff panel.</p>
-          <a class="btn" href="https://dmodz-scripts.tebex.store/package/7885400">View on Tebex</a>
+          <div class="btns"><a class="btn ghost" href="/motorcontrol/">Details</a><a class="btn" href="https://dmodz-scripts.tebex.store/package/7885400">Buy</a></div>
         </div>
       </article>
       <article class="card">
-        <a href="https://dmodz-scripts.tebex.store/package/7731381" class="cover"><img src="assets/covers/clothing.jpg" alt="DModz Clothing cover" loading="lazy" width="480" height="605"></a>
+        <a href="/clothing/" class="cover"><img src="/assets/covers/clothing.jpg" alt="DModz Clothing cover" loading="lazy" width="480" height="605"></a>
         <div class="body">
-          <div class="top"><h3>Clothing</h3><span class="price">£25</span></div>
+          <div class="top"><h3><a href="/clothing/">Clothing</a></h3><span class="price">£25</span></div>
           <p class="fw">Qbox</p>
           <p class="head">A clothing store that photographs itself.</p>
           <p class="desc">Every vanilla, DLC and streamed item found automatically, with clean transparent thumbnails in a fast catalogue.</p>
-          <a class="btn" href="https://dmodz-scripts.tebex.store/package/7731381">View on Tebex</a>
+          <div class="btns"><a class="btn ghost" href="/clothing/">Details</a><a class="btn" href="https://dmodz-scripts.tebex.store/package/7731381">Buy</a></div>
         </div>
       </article>
       <article class="card">
-        <a href="https://dmodz-scripts.tebex.store/package/7732297" class="cover"><img src="assets/covers/hiddendepths.jpg" alt="DModz HiddenDepths cover" loading="lazy" width="480" height="605"></a>
+        <a href="/hiddendepths/" class="cover"><img src="/assets/covers/hiddendepths.jpg" alt="DModz HiddenDepths cover" loading="lazy" width="480" height="605"></a>
         <div class="body">
-          <div class="top"><h3>HiddenDepths</h3><span class="price">£25</span></div>
+          <div class="top"><h3><a href="/hiddendepths/">HiddenDepths</a></h3><span class="price">£25</span></div>
           <p class="fw">Qbox</p>
           <p class="head">Magnet fishing with real rope physics.</p>
           <p class="desc">Cast a magnet from a bridge or pier, haul it up with a tension minigame and fill a collectible Discovery Journal.</p>
-          <a class="btn" href="https://dmodz-scripts.tebex.store/package/7732297">View on Tebex</a>
+          <div class="btns"><a class="btn ghost" href="/hiddendepths/">Details</a><a class="btn" href="https://dmodz-scripts.tebex.store/package/7732297">Buy</a></div>
         </div>
       </article>
       <article class="card">
-        <a href="https://dmodz-scripts.tebex.store/package/7731345" class="cover"><img src="assets/covers/raffle.jpg" alt="DModz Raffle cover" loading="lazy" width="480" height="605"></a>
+        <a href="/raffle/" class="cover"><img src="/assets/covers/raffle.jpg" alt="DModz Raffle cover" loading="lazy" width="480" height="605"></a>
         <div class="body">
-          <div class="top"><h3>Raffle</h3><span class="price">£20</span></div>
+          <div class="top"><h3><a href="/raffle/">Raffle</a></h3><span class="price">£20</span></div>
           <p class="fw">Qbox</p>
           <p class="head">A UK-style competition site, inside the game.</p>
           <p class="desc">Raffles and prize draws with numbered tickets, instant wins, countdowns and a winners wall, paid with in-game money.</p>
-          <a class="btn" href="https://dmodz-scripts.tebex.store/package/7731345">View on Tebex</a>
+          <div class="btns"><a class="btn ghost" href="/raffle/">Details</a><a class="btn" href="https://dmodz-scripts.tebex.store/package/7731345">Buy</a></div>
         </div>
       </article>
       <article class="card">
-        <a href="https://dmodz-scripts.tebex.store/package/7571523" class="cover"><img src="assets/covers/urbantheft.jpg" alt="DModz UrbanTheft cover" loading="lazy" width="480" height="605"></a>
+        <a href="/urbantheft/" class="cover"><img src="/assets/covers/urbantheft.jpg" alt="DModz UrbanTheft cover" loading="lazy" width="480" height="605"></a>
         <div class="body">
-          <div class="top"><h3>UrbanTheft</h3><span class="price">£20</span></div>
+          <div class="top"><h3><a href="/urbantheft/">UrbanTheft</a></h3><span class="price">£20</span></div>
           <p class="fw">Qbox</p>
           <p class="head">Vehicle break-ins, street theft and a fence.</p>
           <p class="desc">Break into parked cars, lift accessories off players and sell it all to a fence, with every attempt risking the police.</p>
-          <a class="btn" href="https://dmodz-scripts.tebex.store/package/7571523">View on Tebex</a>
+          <div class="btns"><a class="btn ghost" href="/urbantheft/">Details</a><a class="btn" href="https://dmodz-scripts.tebex.store/package/7571523">Buy</a></div>
         </div>
       </article>
       <article class="card">
-        <a href="https://dmodz-scripts.tebex.store/package/7571477" class="cover"><img src="assets/covers/fleetstudio.jpg" alt="DModz FleetStudio cover" loading="lazy" width="480" height="605"></a>
+        <a href="/fleetstudio/" class="cover"><img src="/assets/covers/fleetstudio.jpg" alt="DModz FleetStudio cover" loading="lazy" width="480" height="605"></a>
         <div class="body">
-          <div class="top"><h3>FleetStudio</h3><span class="price">£15</span></div>
+          <div class="top"><h3><a href="/fleetstudio/">FleetStudio</a></h3><span class="price">£15</span></div>
           <p class="fw">Qbox · QBCore</p>
           <p class="head">Police respray, livery, repair and wash bays.</p>
           <p class="desc">Service points for the police fleet, placed anywhere from an in-game panel. No coordinates to edit.</p>
-          <a class="btn" href="https://dmodz-scripts.tebex.store/package/7571477">View on Tebex</a>
+          <div class="btns"><a class="btn ghost" href="/fleetstudio/">Details</a><a class="btn" href="https://dmodz-scripts.tebex.store/package/7571477">Buy</a></div>
         </div>
       </article>
       <article class="card">
-        <a href="https://dmodz-scripts.tebex.store/package/7597453" class="cover"><img src="assets/covers/interaction.jpg" alt="DModz Interaction cover" loading="lazy" width="480" height="605"></a>
+        <a href="/interaction/" class="cover"><img src="/assets/covers/interaction.jpg" alt="DModz Interaction cover" loading="lazy" width="480" height="605"></a>
         <div class="body">
-          <div class="top"><h3>Interaction</h3><span class="price">£10</span></div>
+          <div class="top"><h3><a href="/interaction/">Interaction</a></h3><span class="price">£10</span></div>
           <p class="fw">ox_target</p>
           <p class="head">Search, carry and vehicle seating, done properly.</p>
           <p class="desc">The player interactions every server needs, as ox_target options with server-side checks.</p>
-          <a class="btn" href="https://dmodz-scripts.tebex.store/package/7597453">View on Tebex</a>
+          <div class="btns"><a class="btn ghost" href="/interaction/">Details</a><a class="btn" href="https://dmodz-scripts.tebex.store/package/7597453">Buy</a></div>
         </div>
       </article>
       <article class="card">
-        <a href="https://dmodz-scripts.tebex.store/package/7571507" class="cover"><img src="assets/covers/loadingscreen.jpg" alt="DModz LoadingScreen cover" loading="lazy" width="480" height="605"></a>
+        <a href="/loadingscreen/" class="cover"><img src="/assets/covers/loadingscreen.jpg" alt="DModz LoadingScreen cover" loading="lazy" width="480" height="605"></a>
         <div class="body">
-          <div class="top"><h3>LoadingScreen</h3><span class="price">£10</span></div>
+          <div class="top"><h3><a href="/loadingscreen/">LoadingScreen</a></h3><span class="price">£10</span></div>
           <p class="fw">Standalone</p>
           <p class="head">A cinematic loading screen.</p>
           <p class="desc">Rain, a slow pan-and-zoom slideshow, a glitch title, cycling tips and a built-in music player.</p>
-          <a class="btn" href="https://dmodz-scripts.tebex.store/package/7571507">View on Tebex</a>
+          <div class="btns"><a class="btn ghost" href="/loadingscreen/">Details</a><a class="btn" href="https://dmodz-scripts.tebex.store/package/7571507">Buy</a></div>
         </div>
       </article>
     </div>
@@ -257,15 +203,15 @@ footer a{color:var(--muted)}
     <p class="sub">Buy together and save.</p>
     <div class="bundles">
       <a class="bundle" href="https://dmodz-scripts.tebex.store/package/7885763">
-        <img src="assets/bundles/business.jpg" alt="Business Owner Bundle" loading="lazy">
+        <img src="/assets/bundles/business.jpg" alt="Business Owner Bundle" loading="lazy">
         <div><h3>Business Owner Bundle</h3><p>GlenFuels · Hospitality · MusicPlayer</p><p class="save">£140 <span>save £45</span></p></div>
       </a>
       <a class="bundle" href="https://dmodz-scripts.tebex.store/package/7885757">
-        <img src="assets/bundles/emergency.jpg" alt="Emergency Services Bundle" loading="lazy">
+        <img src="/assets/bundles/emergency.jpg" alt="Emergency Services Bundle" loading="lazy">
         <div><h3>Emergency Services Bundle</h3><p>EmergencyFX · MotorControl · Vital</p><p class="save">£75 <span>save £20</span></p></div>
       </a>
       <a class="bundle" href="https://dmodz-scripts.tebex.store/package/7885765">
-        <img src="assets/bundles/essentials.jpg" alt="Server Essentials Bundle" loading="lazy">
+        <img src="/assets/bundles/essentials.jpg" alt="Server Essentials Bundle" loading="lazy">
         <div><h3>Server Essentials Bundle</h3><p>Clothing · FleetStudio · Interaction · LoadingScreen</p><p class="save">£50 <span>save £10</span></p></div>
       </a>
     </div>
@@ -274,20 +220,13 @@ footer a{color:var(--muted)}
   <section id="custom">
     <h2>Custom work</h2>
     <p class="sub">One-off MLOs and scripts, built for your server.</p>
-    <div class="custom">
-      <div>
-        <h3 style="margin:0 0 8px;font-size:22px">Christmas in Belfast</h3>
-        <p class="sub">A Christmas park built around Belfast Rise, the "Balls on the Falls". The monument is a custom model, with a life-size diorama train that drives around its track with smoke and sound, light tunnels inspired by Lisburn Castle Gardens and Antrim Enchanted Gardens, and an animated Santa's workshop where the elves cut, build and paint the toys.</p>
-        <div class="xmas">
-        <figure><img src="assets/xmas/1-overview.jpg" alt="The park around Belfast Rise" loading="lazy"><figcaption>The park around Belfast Rise</figcaption></figure>
-        <figure><img src="assets/xmas/6-train-diorama.jpg" alt="The diorama train" loading="lazy"><figcaption>The diorama train</figcaption></figure>
-        <figure><img src="assets/xmas/7-santas-workshop.jpg" alt="Santa&#x27;s workshop" loading="lazy"><figcaption>Santa&#x27;s workshop</figcaption></figure>
-        <figure><img src="assets/xmas/2-light-tunnel.jpg" alt="A light tunnel" loading="lazy"><figcaption>A light tunnel</figcaption></figure>
-        </div>
-        <p style="margin-top:20px"><a class="btn" href="https://discord.gg/4jkGEXTX3n">Ask about custom work</a></p>
-      </div>
-      <div class="short"><iframe src="https://www.youtube-nocookie.com/embed/iz9OYVtfvAc" title="Christmas in Belfast" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <div class="gallery">
+<figure><a href="/assets/xmas/1-overview.jpg" target="_blank" rel="noopener"><img src="/assets/xmas/1-overview.jpg" alt="The park around Belfast Rise" loading="lazy"></a><figcaption>The park around Belfast Rise</figcaption></figure>
+<figure><a href="/assets/xmas/2-light-tunnel.jpg" target="_blank" rel="noopener"><img src="/assets/xmas/2-light-tunnel.jpg" alt="A light tunnel" loading="lazy"></a><figcaption>A light tunnel</figcaption></figure>
+<figure><a href="/assets/xmas/6-train-diorama.jpg" target="_blank" rel="noopener"><img src="/assets/xmas/6-train-diorama.jpg" alt="The diorama train" loading="lazy"></a><figcaption>The diorama train</figcaption></figure>
+<figure><a href="/assets/xmas/7-santas-workshop.jpg" target="_blank" rel="noopener"><img src="/assets/xmas/7-santas-workshop.jpg" alt="Santa&#x27;s workshop" loading="lazy"></a><figcaption>Santa&#x27;s workshop</figcaption></figure>
     </div>
+    <div class="ctas" style="justify-content:flex-start;margin-top:20px"><a class="btn" href="/custom-work/">See the custom work</a><a class="btn ghost" href="https://discord.gg/4jkGEXTX3n">Ask about a build</a></div>
   </section>
 
   <section id="why">
@@ -299,6 +238,7 @@ footer a{color:var(--muted)}
       <div><h3>Free updates</h3><p>Updates arrive through the Cfx Portal and are posted in the Discord.</p></div>
       <div><h3>Real support</h3><p>Open a ticket in the Discord and talk to the developer.</p></div>
     </div>
+    <p class="note">Got a question first? <a href="/faq/">Read the FAQ</a>.</p>
   </section>
 </div>
 
@@ -308,6 +248,7 @@ footer a{color:var(--muted)}
   <a href="https://discord.gg/4jkGEXTX3n">Discord</a>
   <a href="https://www.youtube.com/channel/UCsoENTk0qZGBaIsxh2XhhYA">YouTube</a>
   <a href="https://www.tiktok.com/@dmodz_">TikTok</a>
+  <a href="/faq/">FAQ</a>
   <span style="margin-left:auto">Not affiliated with Rockstar Games or Cfx.re.</span>
 </div></footer>
 </body>
