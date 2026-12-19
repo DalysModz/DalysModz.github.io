@@ -88,6 +88,10 @@ h2{font-size:28px;margin:0 0 6px}
 .feats li strong{color:var(--text)}
 .feats p{color:var(--muted);margin:0 0 8px}
 .note{color:var(--muted);font-size:14px;margin-top:22px}
+.review{margin:16px 0 0;padding:14px 16px;border-left:3px solid var(--pink);background:var(--panel);border-radius:0 12px 12px 0}
+.review p{margin:0;font-size:16px}
+.review cite{display:block;margin-top:6px;color:var(--muted);font-size:13px;font-style:normal}
+.review cite a{color:var(--muted)}
 .inbundle{display:flex;gap:16px;align-items:center;background:linear-gradient(90deg,#2a0f1c,var(--panel));border:1px solid #4a1d33;border-radius:14px;padding:16px;text-decoration:none;color:var(--text)}
 .inbundle img{width:84px;border-radius:10px}
 .inbundle p{margin:2px 0 0;color:var(--muted);font-size:14px}
