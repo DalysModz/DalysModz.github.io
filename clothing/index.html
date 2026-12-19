@@ -53,6 +53,11 @@
   </div>
 
   <section>
+    <h2>Watch it</h2>
+    <p class="sub">The full Clothing showcase.</p>
+    <div class="video" style="max-width:900px"><a class="yt" href="https://www.youtube.com/watch?v=E35vKuQXKag" data-id="E35vKuQXKag" title="DModz Clothing showcase"><img src="https://i.ytimg.com/vi/E35vKuQXKag/hqdefault.jpg" alt="DModz Clothing showcase" loading="lazy" width="480" height="360"><span></span></a></div>
+  </section>
+  <section>
     <h2>Features</h2>
     <p class="sub">Everything Clothing does.</p>
     <div class="feats">
@@ -99,5 +104,5 @@
   <a href="/faq/">FAQ</a>
   <span style="margin-left:auto">Not affiliated with Rockstar Games or Cfx.re.</span>
 </div></footer>
-</body>
+<script>document.addEventListener('click',function(e){var a=e.target.closest('a.yt');if(!a)return;e.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.id+'?autoplay=1';f.title=a.title;f.allow='accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;a.replaceWith(f);});</script></body>
 </html>
