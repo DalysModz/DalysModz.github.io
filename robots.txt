@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://dalysmodz.github.io/sitemap.xml
+Sitemap: https://dmodz.com/sitemap.xml
