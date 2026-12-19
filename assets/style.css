@@ -17,7 +17,7 @@ nav a.l:hover,nav a.l.on{color:var(--text)}
 .btn:hover{background:var(--pink2)}
 .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
 .btn.ghost:hover{border-color:#3a3a52;background:#151520}
-.hero img{width:100%;border-bottom:1px solid var(--line)}
+.hero img{width:100%;height:auto;display:block;border-bottom:1px solid var(--line)}
 .intro{text-align:center;padding:42px 0 10px}
 .intro h1{font-size:clamp(28px,4vw,44px);margin:0 0 10px;line-height:1.15}
 .intro p{color:var(--muted);max-width:720px;margin:0 auto 22px;font-size:18px}
