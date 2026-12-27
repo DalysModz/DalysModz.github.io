@@ -89,6 +89,9 @@ h2{font-size:28px;margin:0 0 6px}
 .feats li{margin:0 0 6px}
 .feats li strong{color:var(--text)}
 .feats p{color:var(--muted);margin:0 0 8px}
+.feats ol{margin:0;padding-left:20px;color:var(--muted)}
+.feats ol li{margin:0 0 8px}
+.feats .from{display:block;margin:12px 0 0;font-weight:800;color:var(--pink2)}
 .note{color:var(--muted);font-size:14px;margin-top:22px}
 .review{margin:16px 0 0;padding:14px 16px;border-left:3px solid var(--pink);background:var(--panel);border-radius:0 12px 12px 0}
 .review p{margin:0;font-size:16px}
