@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- LINK PREVIEWS (optional): Discord, X and WhatsApp read these three lines straight from the file,
+     so put your server's name, tagline and a picture here too. See README.md, "Link previews". -->
+<title>Roleplay Server</title>
+<meta name="description" content="A FiveM roleplay server.">
+<meta property="og:image" content="assets/img/hero-sm.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="config.js"></script>
+<script src="demo.js"></script>
+</head>
+<body data-page="home">
+<div data-shell-top></div>
+
+<section class="hero">
+  <div class="hero-bg" data-hero></div>
+  <div class="wrap hero-in">
+    <p class="eyebrow"><span class="dot"></span><span data-status>FiveM roleplay</span></p>
+    <h1 data-name></h1>
+    <p class="lede" data-tagline></p>
+    <div class="ctas">
+      <a class="btn" data-connect-link>Connect now</a>
+      <a class="btn btn-ghost" data-discord target="_blank" rel="noopener">Join the Discord</a>
+    </div>
+    <button class="copy" data-copy><span class="mono" data-connect></span><span class="copy-tag">Copy</span></button>
+    <div class="countdown" data-countdown hidden>
+      <p class="cd-title" data-cd-title></p>
+      <div class="cd-grid">
+        <div><b data-cd="d">0</b><span>days</span></div>
+        <div><b data-cd="h">0</b><span>hours</span></div>
+        <div><b data-cd="m">0</b><span>mins</span></div>
+        <div><b data-cd="s">0</b><span>secs</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true"></div>
+</section>
+
+<main>
+  <section class="wrap status-row" id="status" data-status-row>
+    <article class="panel server" data-server hidden>
+      <div class="panel-head"><span class="state" data-sv-state>Checking...</span><span class="muted small">Live from the FiveM server list</span></div>
+      <p class="big"><b data-sv-count>-</b><span class="muted"> / <span data-sv-max>-</span> players</span></p>
+      <div class="meter"><span data-sv-meter></span></div>
+      <ul class="players" data-sv-players></ul>
+    </article>
+    <article class="panel discord-card" data-dc hidden>
+      <div class="panel-head"><span class="dc-name" data-dc-name>Discord</span><span class="muted small">Community</span></div>
+      <p class="big"><b data-dc-members>-</b><span class="muted"> members</span></p>
+      <p class="online"><span class="g-dot"></span><b data-dc-online>-</b> online now</p>
+      <a class="btn btn-sm" data-discord target="_blank" rel="noopener">Join the Discord</a>
+    </article>
+  </section>
+
+  <section class="wrap sec" id="about">
+    <div class="sec-head">
+      <p class="kicker">Why play here</p>
+      <h2>Built for people who take the city seriously</h2>
+    </div>
+    <div class="features" data-features></div>
+  </section>
+
+  <section class="band" id="jobs">
+    <div class="wrap sec">
+      <div class="sec-head row-head">
+        <div><p class="kicker">Jobs</p><h2>Find your place in the city</h2></div>
+        <a class="link" href="team.html#apply" data-if="staff-or-apps">Applications <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="depts" data-departments></div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="news" data-if="updates">
+    <div class="sec-head row-head">
+      <div><p class="kicker">Latest</p><h2>What's new in the city</h2></div>
+      <a class="link" href="updates.html">All updates <span aria-hidden="true">&rarr;</span></a>
+    </div>
+    <div class="news-grid" data-updates-preview></div>
+  </section>
+
+  <section class="band" id="gallery" data-if="gallery">
+    <div class="wrap sec">
+      <div class="sec-head row-head">
+        <div><p class="kicker">Gallery</p><h2>Life in the city</h2></div>
+        <a class="link" href="gallery.html">Full gallery <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="shots shots-home" data-gallery-preview></div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="join">
+    <div class="sec-head">
+      <p class="kicker">Getting in</p>
+      <h2>From zero to in the city</h2>
+    </div>
+    <ol class="steps" data-steps></ol>
+  </section>
+
+  <section class="band" id="rules">
+    <div class="wrap sec split">
+      <div class="sec-head">
+        <p class="kicker">Rules</p>
+        <h2>The short version</h2>
+        <p class="muted">Read the full rules before you apply. Breaking them can cost you your whitelist.</p>
+        <a class="btn btn-ghost" href="rules.html">Read all the rules</a>
+      </div>
+      <ul class="rule-preview" data-rule-preview></ul>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="store" data-if="store">
+    <div class="store-card">
+      <div>
+        <p class="kicker">Support the server</p>
+        <h2>Keep the lights on</h2>
+        <p class="muted">Every purchase goes straight back into the server: hosting, scripts and maps.</p>
+      </div>
+      <a class="btn" data-store target="_blank" rel="noopener">Visit the store</a>
+    </div>
+  </section>
+
+  <section class="band" id="faq">
+    <div class="wrap sec">
+      <div class="sec-head">
+        <p class="kicker">FAQ</p>
+        <h2>Questions people ask</h2>
+      </div>
+      <div class="faq" data-faq></div>
+    </div>
+  </section>
+
+  <section class="wrap sec cta-final">
+    <h2>See you in the city</h2>
+    <p class="muted">Join the Discord to apply, meet the community and get the latest news.</p>
+    <a class="btn" data-discord target="_blank" rel="noopener">Join the Discord</a>
+  </section>
+</main>
+
+<div data-shell-foot></div>
+<div class="lightbox" data-lightbox hidden>
+  <button class="lb-close" data-lb-close aria-label="Close">&times;</button>
+  <button class="lb-nav lb-prev" data-lb-prev aria-label="Previous picture">&#8249;</button>
+  <figure><img data-lb-img alt=""><figcaption data-lb-cap></figcaption></figure>
+  <button class="lb-nav lb-next" data-lb-next aria-label="Next picture">&#8250;</button>
+</div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

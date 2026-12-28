@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- LINK PREVIEWS (optional): Discord, X and WhatsApp read these three lines straight from the file,
+     so put your server's name, tagline and a picture here too. See README.md, "Link previews". -->
+<title>Gallery</title>
+<meta name="description" content="A FiveM roleplay server.">
+<meta property="og:image" content="assets/img/hero-sm.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="config.js"></script>
+<script src="demo.js"></script>
+</head>
+<body data-page="gallery">
+<div data-shell-top></div>
+
+<main class="page">
+  <section class="wrap sec">
+    <div class="sec-head">
+      <p class="kicker">Gallery</p>
+      <h1 class="page-title">Life in the city</h1>
+      <p class="muted">Moments from around the server. Click any picture to see it full size.</p>
+    </div>
+    <div class="shots" data-gallery></div>
+  </section>
+</main>
+
+<div data-shell-foot></div>
+<div class="lightbox" data-lightbox hidden>
+  <button class="lb-close" data-lb-close aria-label="Close">&times;</button>
+  <button class="lb-nav lb-prev" data-lb-prev aria-label="Previous picture">&#8249;</button>
+  <figure><img data-lb-img alt=""><figcaption data-lb-cap></figcaption></figure>
+  <button class="lb-nav lb-next" data-lb-next aria-label="Next picture">&#8250;</button>
+</div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
