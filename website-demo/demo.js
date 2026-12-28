@@ -6,8 +6,6 @@
   S.connect = "cfx.re/join/8emrl34";
   S.discord = "https://discord.gg/4jkGEXTX3n";
   S.store = "https://dmodz-scripts.tebex.store/";
-  // phones get the 960px hero (index.html preloads the same file, see site2.website_demo)
-  S.heroImage = window.matchMedia("(max-width: 699px)").matches ? "assets/img/hero-sm.jpg" : "assets/img/hero.jpg";
   S.announcement = { text: "This is a live demo of the FiveM RP Server Website Template. Get it for £19", link: "https://payhip.com/b/y62HC" };
   var d = new Date(Date.now() + 12 * 864e5); d.setHours(20, 0, 0, 0);
   S.countdown = { title: "Season 2 launches in", date: d.toISOString().slice(0, 16) };

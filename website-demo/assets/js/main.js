@@ -147,7 +147,8 @@
 
   /* ---------- hero ---------- */
   var hero = $("[data-hero]");
-  if (hero && S.heroImage) hero.style.backgroundImage = "url('" + S.heroImage.replace(/'/g, "%27") + "')";
+  var heroSrc = S._heroSrc || ((window.matchMedia && window.matchMedia("(max-width: 699px)").matches && S.heroImageMobile) || S.heroImage);
+  if (hero && heroSrc) hero.style.backgroundImage = "url('" + heroSrc.replace(/'/g, "%27") + "')";
   if (hero && S.heroVideo && !reduced) {
     hero.innerHTML = '<video autoplay muted loop playsinline' + (S.heroImage ? ' poster="' + esc(S.heroImage) + '"' : "") + '><source src="' + esc(S.heroVideo) + '" type="video/mp4"></video>';
     hero.classList.add("has-video");

@@ -72,6 +72,7 @@ window.SITE = {
 
   /* ---- Hero image -------------------------------------------- */
   heroImage: "assets/img/hero.jpg",           // swap for your own screenshot (1920x1080 works best)
+  heroImageMobile: "assets/img/hero-sm.jpg",  // smaller copy for phones (960x540) so the page loads faster; "" = use heroImage everywhere
   heroVideo: "",                              // optional: an .mp4 file that plays behind the hero instead
 
   /* ---- Feature cards ------------------------------------------
