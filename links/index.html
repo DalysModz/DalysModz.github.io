@@ -41,14 +41,17 @@
     <div class="video"><a class="yt" href="https://www.youtube.com/watch?v=KbWn-lQGbA4" data-id="KbWn-lQGbA4" title="DModz trailer"><img src="https://i.ytimg.com/vi/KbWn-lQGbA4/hqdefault.jpg" alt="DModz trailer" loading="lazy" width="480" height="360"><span></span></a></div>
   </section>
   <div class="lks">
-    <a class="lk main" href="https://dmodz-scripts.tebex.store"><b>Script store</b><span>14 FiveM scripts and MLOs on Tebex</span></a>
-    <a class="lk" href="https://discord.gg/4jkGEXTX3n"><b>Discord</b><span>Support, updates and release news</span></a>
-    <a class="lk" href="https://www.youtube.com/channel/UCsoENTk0qZGBaIsxh2XhhYA"><b>YouTube</b><span>Trailers and showcases for every script</span></a>
-    <a class="lk" href="https://payhip.com/DModz"><b>Server templates</b><span>Discord and website templates for your server</span></a>
-    <a class="lk" href="/custom-work/"><b>Custom work</b><span>Scripts, MLOs, fixes and trailers made to order</span></a>
-    <a class="lk" href="/"><b>dmodz.com</b><span>Every script with videos and pictures</span></a>
+    <a class="lk main" data-to="store" href="https://go.dmodz.com/?to=store&amp;src=links"><b>Script store</b><span>14 FiveM scripts and MLOs on Tebex</span></a>
+    <a class="lk" data-to="discord" href="https://go.dmodz.com/?to=discord&amp;src=links"><b>Discord</b><span>Support, updates and release news</span></a>
+    <a class="lk" data-to="youtube" href="https://go.dmodz.com/?to=youtube&amp;src=links"><b>YouTube</b><span>Trailers and showcases for every script</span></a>
+    <a class="lk" data-to="templates" href="https://go.dmodz.com/?to=templates&amp;src=links"><b>Server templates</b><span>Discord and website templates for your server</span></a>
+    <a class="lk" data-to="custom" href="https://go.dmodz.com/?to=custom&amp;src=links"><b>Custom work</b><span>Scripts, MLOs, fixes and trailers made to order</span></a>
+    <a class="lk" data-to="site" href="https://go.dmodz.com/?to=site&amp;src=links"><b>dmodz.com</b><span>Every script with videos and pictures</span></a>
   </div>
 </div>
+<script>(function(){var q=new URLSearchParams(location.search).get("src"),r=document.referrer||"",m=[["instagram","instagram"],["tiktok","tiktok"],["youtube","youtube"],["youtu.be","youtube"],["facebook","facebook"],["fb.","facebook"],["cfx.re","cfx"],["discord","discord"],["google","google"],["bing","bing"],["tebex","tebex"]],src=q?q.replace(/[^a-z0-9_-]/gi,"").toLowerCase():"";
+if(!src){for(var j=0;j<m.length;j++)if(r.indexOf(m[j][0])>-1){src=m[j][1];break;}}if(!src)src=r?"other":"direct";
+document.querySelectorAll("a.lk[data-to]").forEach(function(a){a.href="https://go.dmodz.com/?to="+a.dataset.to+"&src=links-"+src;});})();</script>
 <script>(function(){var L=[["2026-12-27T19:00:00Z", "IwoQ3ORcd9Y", "EmergencyFX"], ["2026-12-28T19:00:00Z", "c2iliVmsTHg", "Vital"], ["2026-12-29T19:00:00Z", "G1_5ozb4JSA", "Hospitality"], ["2026-12-29T22:35:00Z", "YY4FaQ5nM7Y", "Breach"], ["2026-12-30T19:00:00Z", "-kuDwicPlqw", "UrbanTheft"], ["2026-12-31T19:00:00Z", "sIrKGp4Ehys", "Interaction"], ["2027-01-01T19:00:00Z", "TS1Lg9hwr_8", "LoadingScreen"], ["2027-01-02T19:00:00Z", "fuoFZwoKIQg", "MusicPlayer"], ["2027-01-03T19:00:00Z", "SBqlcEFetxI", "Raffle"], ["2027-01-04T19:00:00Z", "_OnQMjE0cdg", "MotorControl"], ["2027-01-05T19:00:00Z", "wqEji9gJwZU", "Clothing"], ["2027-01-06T19:00:00Z", "UgLN5pFWwa8", "FleetStudio"], ["2027-01-07T19:00:00Z", "Ziujq8HR-kY", "HiddenDepths"]],now=Date.now(),p=null;for(var k=0;k<L.length;k++)if(Date.parse(L[k][0])<=now)p=L[k];if(!p)return;
 var s=document.getElementById("watch"),id=p[1],a=s.querySelector("a.yt");
 if(a){a.dataset.id=id;a.href="https://www.youtube.com/watch?v="+id;var i=a.querySelector("img");if(i)i.src="https://i.ytimg.com/vi/"+id+"/hqdefault.jpg";}
